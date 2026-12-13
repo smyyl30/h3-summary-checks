@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 626" width="980" height="626" role="img" aria-labelledby="title desc">
+<title id="title">Changes in the share of each category</title>
+<desc id="desc">Current share minus earlier share in percentage points. Both panels use the same scale. Total variation uses unrounded shares.</desc>
+<rect width="980" height="626" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#173547">
+<text x="30" y="40" font-size="27" font-weight="700" text-anchor="start" fill="#173547">Changes in category shares</text>
+<text x="30" y="69" font-size="17" font-weight="400" text-anchor="start" fill="#173547">Current display minus earlier display, in percentage points</text>
+<text x="295" y="103" font-size="15" font-weight="400" text-anchor="middle" fill="#4A6576">-3</text>
+<text x="395" y="103" font-size="15" font-weight="400" text-anchor="middle" fill="#4A6576">-2</text>
+<text x="495" y="103" font-size="15" font-weight="400" text-anchor="middle" fill="#4A6576">-1</text>
+<text x="595" y="103" font-size="15" font-weight="400" text-anchor="middle" fill="#4A6576">0</text>
+<text x="695" y="103" font-size="15" font-weight="400" text-anchor="middle" fill="#4A6576">+1</text>
+<text x="795" y="103" font-size="15" font-weight="400" text-anchor="middle" fill="#4A6576">+2</text>
+<text x="895" y="103" font-size="15" font-weight="400" text-anchor="middle" fill="#4A6576">+3</text>
+<path d="M30 114 L950 114" stroke="#B8CBD2"/>
+<text x="30" y="145" font-size="19" font-weight="700" text-anchor="start" fill="#173547">Sampling region</text>
+<text x="950" y="145" font-size="17" font-weight="700" text-anchor="end" fill="#173547">Total variation  0.73%</text>
+<path d="M295 157 L295 350" stroke="#E0E9ED"/>
+<path d="M395 157 L395 350" stroke="#E0E9ED"/>
+<path d="M495 157 L495 350" stroke="#E0E9ED"/>
+<path d="M595 157 L595 350" stroke="#94AAB1"/>
+<path d="M695 157 L695 350" stroke="#E0E9ED"/>
+<path d="M795 157 L795 350" stroke="#E0E9ED"/>
+<path d="M895 157 L895 350" stroke="#E0E9ED"/>
+<text x="30" y="182" font-size="16" font-weight="400" text-anchor="start" fill="#173547">China</text>
+<rect x="594.072" y="170" width="0.928" height="14" fill="#9E442B"/>
+<text x="950" y="182" font-size="16" font-weight="700" text-anchor="end" fill="#9E442B">&lt;0.01</text>
+<text x="30" y="214" font-size="16" font-weight="400" text-anchor="start" fill="#173547">Other Eurasia</text>
+<rect x="595.000" y="202" width="64.311" height="14" fill="#006C68"/>
+<text x="950" y="214" font-size="16" font-weight="700" text-anchor="end" fill="#006C68">+0.64</text>
+<text x="30" y="246" font-size="16" font-weight="400" text-anchor="start" fill="#173547">North America</text>
+<rect x="595.000" y="234" width="6.009" height="14" fill="#006C68"/>
+<text x="950" y="246" font-size="16" font-weight="700" text-anchor="end" fill="#006C68">+0.06</text>
+<text x="30" y="278" font-size="16" font-weight="400" text-anchor="start" fill="#173547">Oceania</text>
+<rect x="595.000" y="266" width="2.390" height="14" fill="#006C68"/>
+<text x="950" y="278" font-size="16" font-weight="700" text-anchor="end" fill="#006C68">+0.02</text>
+<text x="30" y="310" font-size="16" font-weight="400" text-anchor="start" fill="#173547">South America</text>
+<rect x="595.000" y="298" width="0.026" height="14" fill="#006C68"/>
+<text x="950" y="310" font-size="16" font-weight="700" text-anchor="end" fill="#006C68">&lt;0.01</text>
+<text x="30" y="342" font-size="16" font-weight="400" text-anchor="start" fill="#173547">Other or unknown</text>
+<rect x="523.192" y="330" width="71.808" height="14" fill="#9E442B"/>
+<text x="950" y="342" font-size="16" font-weight="700" text-anchor="end" fill="#9E442B">-0.72</text>
+<text x="30" y="389" font-size="19" font-weight="700" text-anchor="start" fill="#173547">Host or source</text>
+<text x="950" y="389" font-size="17" font-weight="700" text-anchor="end" fill="#173547">Total variation  2.76%</text>
+<path d="M295 401 L295 562" stroke="#E0E9ED"/>
+<path d="M395 401 L395 562" stroke="#E0E9ED"/>
+<path d="M495 401 L495 562" stroke="#E0E9ED"/>
+<path d="M595 401 L595 562" stroke="#94AAB1"/>
+<path d="M695 401 L695 562" stroke="#E0E9ED"/>
+<path d="M795 401 L795 562" stroke="#E0E9ED"/>
+<path d="M895 401 L895 562" stroke="#E0E9ED"/>
+<text x="30" y="426" font-size="16" font-weight="400" text-anchor="start" fill="#173547">Wild bird</text>
+<rect x="554.968" y="414" width="40.032" height="14" fill="#9E442B"/>
+<text x="950" y="426" font-size="16" font-weight="700" text-anchor="end" fill="#9E442B">-0.40</text>
+<text x="30" y="458" font-size="16" font-weight="400" text-anchor="start" fill="#173547">Poultry</text>
+<rect x="384.334" y="446" width="210.666" height="14" fill="#9E442B"/>
+<text x="950" y="458" font-size="16" font-weight="700" text-anchor="end" fill="#9E442B">-2.11</text>
+<text x="30" y="490" font-size="16" font-weight="400" text-anchor="start" fill="#173547">Environment</text>
+<rect x="569.519" y="478" width="25.481" height="14" fill="#9E442B"/>
+<text x="950" y="490" font-size="16" font-weight="700" text-anchor="end" fill="#9E442B">-0.25</text>
+<text x="30" y="522" font-size="16" font-weight="400" text-anchor="start" fill="#173547">Unknown avian</text>
+<rect x="595.000" y="510" width="276.175" height="14" fill="#006C68"/>
+<text x="950" y="522" font-size="16" font-weight="700" text-anchor="end" fill="#006C68">+2.76</text>
+<text x="30" y="554" font-size="16" font-weight="400" text-anchor="start" fill="#173547">Human reference</text>
+<rect x="595.000" y="542" width="0.003" height="14" fill="#006C68"/>
+<text x="950" y="554" font-size="16" font-weight="700" text-anchor="end" fill="#006C68">&lt;0.01</text>
+<path d="M30 577 L950 577" stroke="#B8CBD2"/>
+<text x="30" y="606" font-size="15" font-weight="400" text-anchor="start" fill="#4A6576">Table A1   /   Bars show percentage-point changes. Values under 0.01 are shown in absolute terms.</text>
+</g>
+</svg>

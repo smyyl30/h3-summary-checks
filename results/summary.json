@@ -1,0 +1,50 @@
+{
+  "inference_difference": {
+    "published": {
+      "records": 101,
+      "relative_pct": 2.395636
+    },
+    "earlier": {
+      "records": -3,
+      "relative_pct": -0.069444
+    }
+  },
+  "display_totals": {
+    "earlier": 4317,
+    "current": 4314
+  },
+  "composition": {
+    "region": {
+      "tv_pct": 0.727354,
+      "change_pp": {
+        "China": -0.009279,
+        "Other Eurasia": 0.643106,
+        "North America": 0.060085,
+        "Oceania": 0.023905,
+        "South America": 0.000258,
+        "Other or unknown": -0.718075
+      }
+    },
+    "host": {
+      "tv_pct": 2.761779,
+      "change_pp": {
+        "Wild bird": -0.400316,
+        "Poultry": -2.106657,
+        "Environment": -0.254807,
+        "Unknown avian": 2.761747,
+        "Human reference": 3.2e-05
+      }
+    }
+  },
+  "support_partition_pct": {
+    "sh_alrt_only": 16.5,
+    "ufboot_only": 5.4,
+    "both": 31.2,
+    "neither": 46.9
+  },
+  "sh_alrt_ratio_from_rounded_rates": 9.0,
+  "timing": {
+    "mean_cpus": 3.7011,
+    "utilisation_pct": 92.5266
+  }
+}
