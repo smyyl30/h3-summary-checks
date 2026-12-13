@@ -1,0 +1,12 @@
+dimension,category,earlier,current
+region,China,863,862
+region,Other Eurasia,1070,1097
+region,North America,2291,2292
+region,Oceania,45,46
+region,South America,16,16
+region,Other or unknown,32,1
+host,Wild bird,2490,2471
+host,Poultry,1610,1518
+host,Environment,11,0
+host,Unknown avian,204,323
+host,Human reference,2,2

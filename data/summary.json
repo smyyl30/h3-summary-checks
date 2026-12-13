@@ -1,0 +1,10 @@
+{
+  "published_inference": 4216,
+  "earlier": {"merged": 4322, "inference": 4320, "display": 4317},
+  "current": {"merged": 4319, "inference": 4317, "display": 4314},
+  "branch_support_pct": {
+    "initial": {"sh_alrt": 5.3, "ufboot": 26.0, "both": 3.8},
+    "corrected": {"sh_alrt": 47.7, "ufboot": 36.6, "both": 31.2}
+  },
+  "timing": {"wall_minutes": 659, "cpu_minutes": 2439, "threads": 4}
+}
